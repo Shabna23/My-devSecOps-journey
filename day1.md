@@ -14,5 +14,10 @@ Action:
 - connect to VM
 - stop 
 
+git add .
+git commit -m "Day 2 notes"
+git push
+git push -u origin main
+git status
 
  
