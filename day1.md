@@ -17,7 +17,7 @@ Action:
 git add .
 git commit -m "Day 2 notes"
 git push
-git push -u origin main
+git push -u origin main (only if push fails)
 git status
 
  
